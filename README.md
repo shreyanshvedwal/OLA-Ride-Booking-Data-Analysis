@@ -87,3 +87,5 @@ The project includes SQL queries to analyze:
 ## Author
 
 Shreyansh vedwal
+Email :- vedshreyansh173@gmail.com
+Linkdin :- https://www.linkedin.com/in/shreyansh-vedwal-76238938a
