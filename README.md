@@ -86,4 +86,4 @@ The project includes SQL queries to analyze:
 
 ## Author
 
-Karan Bisht
+Shreyansh vedwal
